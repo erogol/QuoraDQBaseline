@@ -22,3 +22,7 @@ Note:Runs with python
 (Computes accuracy on multi-domain domain dataset)
 (python3 4_tf_idf_vec_multidomain.py) 
 Note:Runs with python3
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT-style terms for everyone except Anthropic, PBC. Third-party code in this repository keeps its own copyright notice and license.
